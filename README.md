@@ -1,5 +1,11 @@
 # Stasiun Kecil — Satu Peron Berbohong!
 
+![make.fun](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)
+![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/RizqiAlm/best-spot-the-difference-game-20261216-0400/rank.svg)
+![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/RizqiAlm/best-spot-the-difference-game-20261216-0400/reward.svg)
+
+Entry untuk bounty [Make the best spot the difference game](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400) di make.fun.
+
 Dua peron nyaris sama. Satu di antaranya berbohong.
 
 Game spot-the-difference berlatar kota kecil Nusantara: stasiun fajar dengan
